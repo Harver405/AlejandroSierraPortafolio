@@ -18,12 +18,22 @@ import type { ComplementaryService, Package } from "@/types";
 export const PRICING_CURRENCY = "COP" as const;
 export const PRICES_ARE_REFERENTIAL = true;
 
+/** Lo que NO incluye ningún paquete. Se muestra junto a los precios. */
+export const priceExclusions = {
+  es: "Los precios no incluyen dominios, hosting, bases de datos ni servicios de terceros. Estos costos corren por cuenta del cliente.",
+  en: "Prices do not include domains, hosting, databases or third-party services. These costs are paid by the client.",
+} as const;
+
 export const packages: Package[] = [
   {
     id: "landing-page",
     number: "01",
     complexity: "sencillo",
     name: { es: "Landing Page", en: "Landing Page" },
+    summary: {
+      es: "Una página de una sola sección para presentar tu negocio y convertir visitas en contactos por WhatsApp.",
+      en: "A single-page site that presents your business and turns visits into WhatsApp contacts.",
+    },
     audience: {
       es: "Para profesionales, emprendimientos y negocios que necesitan presentar sus servicios.",
       en: "For professionals, startups and businesses that need to present their services.",
@@ -57,6 +67,10 @@ export const packages: Package[] = [
     number: "02",
     complexity: "sencillo",
     name: { es: "Web Profesional", en: "Professional Website" },
+    summary: {
+      es: "Sitio de varias páginas con formularios, integraciones y SEO para una presencia institucional completa.",
+      en: "Multi-page website with forms, integrations and SEO for a complete institutional presence.",
+    },
     audience: {
       es: "Para empresas e instituciones que necesitan una presencia digital completa.",
       en: "For companies and institutions that need a complete digital presence.",
@@ -93,6 +107,10 @@ export const packages: Package[] = [
     number: "03",
     complexity: "complejo",
     name: { es: "Sistemas Web", en: "Web Systems" },
+    summary: {
+      es: "Aplicación web a la medida con usuarios, roles, panel administrativo y reportes para digitalizar un proceso.",
+      en: "Custom web application with users, roles, an admin panel and reports to digitize a process.",
+    },
     audience: {
       es: "Para organizaciones que necesitan digitalizar procesos.",
       en: "For organizations that need to digitize their processes.",
@@ -130,6 +148,10 @@ export const packages: Package[] = [
     number: "04",
     complexity: "complejo",
     name: { es: "Aplicaciones Móviles", en: "Mobile Apps" },
+    summary: {
+      es: "App para Android e iOS conectada a tu backend, lista para publicarse en las tiendas.",
+      en: "Android and iOS app connected to your backend, ready for store publishing.",
+    },
     audience: {
       es: "Para organizaciones que requieren aplicaciones móviles.",
       en: "For organizations that need mobile applications.",

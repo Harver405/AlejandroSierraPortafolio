@@ -1,6 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { packages } from "@/data/packages";
+import { packages, priceExclusions } from "@/data/packages";
 import { projects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import { formatPriceRange } from "@/lib/format";
@@ -56,14 +56,18 @@ export default async function SetupPage({ params }: PageProps<"/[locale]">) {
         {packages.map((pkg) => (
           <li
             key={pkg.id}
-            className="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-surface px-4 py-3"
+            className="rounded-lg bg-surface px-4 py-3"
           >
-            <span>{pkg.name[locale]}</span>
-            <span className="font-mono text-sm">{formatPriceRange(pkg.price, locale)}</span>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="font-medium">{pkg.name[locale]}</span>
+              <span className="font-mono text-sm">{formatPriceRange(pkg.price, locale)}</span>
+            </div>
+            <p className="mt-1 text-sm text-slate-blue">{pkg.summary[locale]}</p>
           </li>
         ))}
       </ul>
-      <p className="mt-3 text-sm text-slate-blue">{t("referential")}</p>
+      <p className="mt-3 text-sm text-frost">{priceExclusions[locale]}</p>
+      <p className="mt-1 text-sm text-slate-blue">{t("referential")}</p>
     </main>
   );
 }

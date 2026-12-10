@@ -66,6 +66,8 @@ export interface Package {
   number: string;
   complexity: ProjectComplexity;
   name: Localized;
+  /** Descripción breve del paquete. */
+  summary: Localized;
   audience: Localized;
   includes: Localized<string[]>;
   /** true cuando la lista de "incluye" depende del alcance. */

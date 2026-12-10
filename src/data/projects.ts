@@ -28,8 +28,8 @@ const pasaportesName = {
   en: "Passport Appointment System",
 };
 const vocacionalName = {
-  es: "Perfil Vocacional Catatumbo",
-  en: "Catatumbo Vocational Profile",
+  es: "Perfil Vocacional Catatumbo — UIS",
+  en: "Catatumbo Vocational Profile — UIS",
 };
 const encuestasName = {
   es: "Plataforma de Encuestas ASEDUIS",
@@ -234,52 +234,6 @@ export const projects: Project[] = [
   },
   {
     number: "06",
-    slug: "ingeviajes",
-    kind: "comercial",
-    complexity: "sencillo",
-    name: ingeviajesName,
-    category: {
-      es: "Herramientas web para agencia de viajes",
-      en: "Web tools for a travel agency",
-    },
-    description: {
-      es: "Desarrollo de herramientas digitales para facilitar procesos de cotización y gestión de servicios turísticos.",
-      en: "Digital tools that simplify quoting and the management of travel services.",
-    },
-    problem: null,
-    solution: null,
-    features: {
-      es: [
-        "Cotizador de vuelos",
-        "Cotizador de servicios",
-        "Cálculo de márgenes",
-        "Cálculo de impuestos",
-        "Generación de cotizaciones",
-        "Impresión de documentos",
-        "Generador de vouchers",
-      ],
-      en: [
-        "Flight quote calculator",
-        "Service quote calculator",
-        "Margin calculation",
-        "Tax calculation",
-        "Quote generation",
-        "Document printing",
-        "Voucher generator",
-      ],
-    },
-    stack: ["HTML", "CSS", "JavaScript"],
-    status: "por-confirmar",
-    demoUrl: null,
-    repoUrl: null,
-    cover: placeholderImage("ingeviajes", ingeviajesName),
-    gallery: [],
-    pending: ["Confirmar estado del proyecto."],
-  },
-  {
-    // Pedido como "Proyecto 08"; el 08 ya corresponde a la investigación IoT.
-    // Número provisional "07" pendiente de confirmar con Alejandro.
-    number: "07",
     slug: "aseduis-tickets-boleteria",
     kind: "comercial",
     complexity: "complejo",
@@ -338,11 +292,54 @@ export const projects: Project[] = [
     cover: placeholderImage("boleteria", boleteriaName),
     gallery: [],
     pending: [
-      "Confirmar número del proyecto (pedido como 08).",
       "Validar lista de funcionalidades.",
       "Confirmar estado (desarrollo / producción).",
       "Confirmar si el envío por WhatsApp es automático o asistido.",
     ],
+  },
+  {
+    number: "07",
+    slug: "ingeviajes",
+    kind: "comercial",
+    complexity: "sencillo",
+    name: ingeviajesName,
+    category: {
+      es: "Herramientas web para agencia de viajes",
+      en: "Web tools for a travel agency",
+    },
+    description: {
+      es: "Desarrollo de herramientas digitales para facilitar procesos de cotización y gestión de servicios turísticos.",
+      en: "Digital tools that simplify quoting and the management of travel services.",
+    },
+    problem: null,
+    solution: null,
+    features: {
+      es: [
+        "Cotizador de vuelos",
+        "Cotizador de servicios",
+        "Cálculo de márgenes",
+        "Cálculo de impuestos",
+        "Generación de cotizaciones",
+        "Impresión de documentos",
+        "Generador de vouchers",
+      ],
+      en: [
+        "Flight quote calculator",
+        "Service quote calculator",
+        "Margin calculation",
+        "Tax calculation",
+        "Quote generation",
+        "Document printing",
+        "Voucher generator",
+      ],
+    },
+    stack: ["HTML", "CSS", "JavaScript"],
+    status: "por-confirmar",
+    demoUrl: null,
+    repoUrl: null,
+    cover: placeholderImage("ingeviajes", ingeviajesName),
+    gallery: [],
+    pending: ["Confirmar estado del proyecto."],
   },
   {
     number: "08",
