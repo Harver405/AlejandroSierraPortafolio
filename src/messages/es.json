@@ -4,10 +4,18 @@
     "description": "Desarrollo de aplicaciones web, móviles y sistemas personalizados para empresas, instituciones y organizaciones. Bucaramanga, Colombia."
   },
   "Setup": {
-    "badge": "Sesión 1 — Configuración",
-    "title": "El proyecto está configurado correctamente",
-    "intro": "Next.js, TypeScript, Tailwind CSS v4, Motion, Lucide React y next-intl están instalados. Esta página es temporal y se reemplazará en las siguientes sesiones.",
-    "projects": "Proyectos cargados desde los datos",
+    "badge": "Sesión 2 — Sistema visual",
+    "title": "Guía del sistema visual",
+    "intro": "Colores, tipografía, botones, tarjetas y etiquetas que usará todo el sitio. Esta página es temporal y se reemplazará en la Sesión 3.",
+    "colors": "Paleta",
+    "typography": "Tipografía",
+    "displaySample": "Construyo tecnología que resuelve problemas reales.",
+    "bodySample": "Texto de párrafo en Geist, con buen interlineado para lectura cómoda en móvil y escritorio.",
+    "buttons": "Botones",
+    "primary": "Solicitar cotización",
+    "secondary": "Ver proyectos",
+    "ghost": "Más información",
+    "projects": "Proyectos: sencillos y complejos",
     "packages": "Paquetes y precios de referencia (COP)",
     "switch": "View in English",
     "referential": "Precios de referencia, sujetos a confirmación."

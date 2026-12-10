@@ -4,10 +4,18 @@
     "description": "Web apps, mobile apps and custom systems for companies, institutions and organizations. Bucaramanga, Colombia."
   },
   "Setup": {
-    "badge": "Session 1 — Setup",
-    "title": "The project is configured correctly",
-    "intro": "Next.js, TypeScript, Tailwind CSS v4, Motion, Lucide React and next-intl are installed. This page is temporary and will be replaced in the next sessions.",
-    "projects": "Projects loaded from data",
+    "badge": "Session 2 — Visual system",
+    "title": "Visual system guide",
+    "intro": "Colors, typography, buttons, cards and labels used across the site. This page is temporary and will be replaced in Session 3.",
+    "colors": "Palette",
+    "typography": "Typography",
+    "displaySample": "I build technology that solves real problems.",
+    "bodySample": "Body text in Geist, with comfortable line height for reading on mobile and desktop.",
+    "buttons": "Buttons",
+    "primary": "Request a quote",
+    "secondary": "View projects",
+    "ghost": "Learn more",
+    "projects": "Projects: simple and complex builds",
     "packages": "Packages and reference prices (COP)",
     "switch": "Ver en español",
     "referential": "Reference prices, subject to confirmation."
