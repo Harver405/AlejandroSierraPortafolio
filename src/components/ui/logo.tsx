@@ -1,58 +1,53 @@
+import Image from "next/image";
 import { cn } from "@/lib/cn";
 
-interface LogoMarkProps {
+/**
+ * Logo personal (PNG original de Alejandro, fondo transparente).
+ * Archivos en /public/images/brand:
+ * - logo.png / logo-mark.png: tinta oscura, para fondos claros.
+ * - logo-light.png / logo-mark-light.png: tinta clara, para fondos oscuros (por defecto).
+ */
+type Tone = "light" | "dark";
+
+const FULL = { width: 724, height: 132 };
+const MARK = { width: 257, height: 132 };
+
+interface LogoProps {
+  /** "light" para fondos oscuros (por defecto), "dark" para fondos claros. */
+  tone?: Tone;
   className?: string;
-  /** Texto accesible. Si el logo va junto al nombre escrito, usar decorative. */
-  title?: string;
-  decorative?: boolean;
+  priority?: boolean;
 }
 
-/**
- * Monograma "AS_" vectorizado a partir del logo personal.
- * Las letras usan `currentColor` (claro sobre fondo oscuro, oscuro sobre claro);
- * el guion bajo siempre es cian.
- */
-export function LogoMark({ className, title = "Alejandro Sierra", decorative }: LogoMarkProps) {
+/** Logo completo: monograma AS_ + "Alejandro Sierra / Systems Engineer". */
+export function Logo({ tone = "light", className, priority }: LogoProps) {
   return (
-    <svg
-      viewBox="0 0 500 260"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={cn("h-8 w-auto", className)}
-      role={decorative ? undefined : "img"}
-      aria-hidden={decorative ? true : undefined}
-      aria-label={decorative ? undefined : title}
-    >
-      <g stroke="currentColor" strokeWidth="38" strokeLinejoin="miter" strokeMiterlimit="4">
-        {/* A + S en un solo trazo */}
-        <path d="M22 250 L150 28 L268 232 L392 232 L428 176 L392 120 L292 120 L262 72 L294 28 L420 28" />
-        {/* Travesaño de la A */}
-        <path d="M92 168 L182 168" />
-      </g>
-      <rect x="424" y="236" width="60" height="18" className="fill-cyan" />
-    </svg>
+    <Image
+      src={tone === "light" ? "/images/brand/logo-light.png" : "/images/brand/logo.png"}
+      alt="Alejandro Sierra — Systems Engineer"
+      width={FULL.width}
+      height={FULL.height}
+      priority={priority}
+      className={cn("h-9 w-auto", className)}
+    />
   );
 }
 
-interface LogoProps {
-  className?: string;
-  /** Muestra el subtítulo "Systems Engineer". */
-  withTagline?: boolean;
+interface LogoMarkProps extends LogoProps {
+  /** Si va junto al nombre escrito, marcarlo como decorativo. */
+  decorative?: boolean;
 }
 
-/** Logo completo: monograma + nombre. */
-export function Logo({ className, withTagline = false }: LogoProps) {
+/** Solo el monograma AS_. */
+export function LogoMark({ tone = "light", className, priority, decorative }: LogoMarkProps) {
   return (
-    <span className={cn("inline-flex items-center gap-3 text-frost", className)}>
-      <LogoMark decorative className="h-7" />
-      <span className="flex flex-col leading-none">
-        <span className="text-base font-semibold tracking-tight">Alejandro Sierra</span>
-        {withTagline && (
-          <span className="mt-1 text-[0.6875rem] font-medium tracking-[0.18em] text-slate-blue uppercase">
-            Systems Engineer
-          </span>
-        )}
-      </span>
-    </span>
+    <Image
+      src={tone === "light" ? "/images/brand/logo-mark-light.png" : "/images/brand/logo-mark.png"}
+      alt={decorative ? "" : "Alejandro Sierra"}
+      width={MARK.width}
+      height={MARK.height}
+      priority={priority}
+      className={cn("h-8 w-auto", className)}
+    />
   );
 }

@@ -36,7 +36,7 @@ export default async function StyleGuidePage({ params }: PageProps<"/[locale]">)
 
       <div className="container-site section-y relative">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <Logo withTagline />
+          <Logo priority />
           <ButtonLink href="/" locale={locale === "es" ? "en" : "es"} variant="ghost">
             {t("switch")}
           </ButtonLink>
@@ -71,9 +71,9 @@ export default async function StyleGuidePage({ params }: PageProps<"/[locale]">)
             <p className="mt-4 font-mono text-sm text-cyan">Geist Sans · Geist Mono</p>
           </Card>
           <Card className="flex flex-col items-center justify-center gap-8">
-            <LogoMark className="h-20 text-frost" />
+            <LogoMark className="h-20" />
             <div className="w-full rounded-control bg-frost p-6 text-center">
-              <LogoMark className="mx-auto h-12 text-graphite" />
+              <Logo tone="dark" className="mx-auto h-10" />
             </div>
           </Card>
         </section>

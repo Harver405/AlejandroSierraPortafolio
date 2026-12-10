@@ -18,8 +18,13 @@ export const technologies: TechnologyCategory[] = [
     items: ["Supabase", "PostgreSQL", "APIs e integraciones"],
   },
   {
+    id: "data",
+    title: { es: "Datos y otros lenguajes", en: "Data & other languages" },
+    items: ["Python", "Pandas", "NumPy", "SQL", "C++"],
+  },
+  {
     id: "tools",
     title: { es: "Herramientas y servicios", en: "Tools & services" },
-    items: ["Git", "GitHub", "Vercel", "Resend", "Bold", "SheetJS"],
+    items: ["Git", "GitHub", "Vercel", "DNS", "Resend", "Bold", "SheetJS"],
   },
 ];
