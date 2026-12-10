@@ -1,0 +1,20 @@
+{
+  "Metadata": {
+    "title": "Alejandro Sierra — Full Stack Software Developer",
+    "description": "Web apps, mobile apps and custom systems for companies, institutions and organizations. Bucaramanga, Colombia."
+  },
+  "Setup": {
+    "badge": "Session 1 — Setup",
+    "title": "The project is configured correctly",
+    "intro": "Next.js, TypeScript, Tailwind CSS v4, Motion, Lucide React and next-intl are installed. This page is temporary and will be replaced in the next sessions.",
+    "projects": "Projects loaded from data",
+    "packages": "Packages and reference prices (COP)",
+    "switch": "Ver en español",
+    "referential": "Reference prices, subject to confirmation."
+  },
+  "Complexity": {
+    "sencillo": "Simple build",
+    "complejo": "Complex build",
+    "investigacion": "Research"
+  }
+}

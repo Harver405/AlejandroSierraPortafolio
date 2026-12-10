@@ -1,0 +1,20 @@
+{
+  "Metadata": {
+    "title": "Alejandro Sierra — Desarrollador de Software Full Stack",
+    "description": "Desarrollo de aplicaciones web, móviles y sistemas personalizados para empresas, instituciones y organizaciones. Bucaramanga, Colombia."
+  },
+  "Setup": {
+    "badge": "Sesión 1 — Configuración",
+    "title": "El proyecto está configurado correctamente",
+    "intro": "Next.js, TypeScript, Tailwind CSS v4, Motion, Lucide React y next-intl están instalados. Esta página es temporal y se reemplazará en las siguientes sesiones.",
+    "projects": "Proyectos cargados desde los datos",
+    "packages": "Paquetes y precios de referencia (COP)",
+    "switch": "View in English",
+    "referential": "Precios de referencia, sujetos a confirmación."
+  },
+  "Complexity": {
+    "sencillo": "Desarrollo sencillo",
+    "complejo": "Desarrollo complejo",
+    "investigacion": "Investigación"
+  }
+}
