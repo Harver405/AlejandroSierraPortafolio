@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 import { routing } from "@/i18n/routing";
 import "./globals.css";
@@ -49,6 +50,7 @@ export default async function LocaleLayout({
           <main id="contenido" tabIndex={-1} className="flex-1 outline-none">
             {children}
           </main>
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

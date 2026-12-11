@@ -137,6 +137,59 @@
     "description": "Lo que conviene acordar desde el inicio para que el proyecto avance sin sorpresas.",
     "disclaimer": "Estas condiciones son lineamientos comerciales informativos, no un contrato jurídico. Cada proyecto se formaliza con su propio acuerdo."
   },
+  "Contact": {
+    "eyebrow": "08 — Contacto",
+    "title": "¿Tienes una idea o necesitas una solución tecnológica?",
+    "description": "Hablemos de tu proyecto. Podemos analizar tus necesidades y encontrar una solución tecnológica que se adapte a tus objetivos.",
+    "emailLabel": "Correo electrónico",
+    "whatsappGreeting": "Hola Alejandro, vi tu portafolio y quiero hablar sobre un proyecto.",
+    "location": "Bucaramanga, Colombia.",
+    "form": {
+      "title": "Solicitar cotización",
+      "required": "Los campos sin marca son obligatorios.",
+      "optional": "opcional",
+      "selectType": "Selecciona una opción",
+      "descriptionPlaceholder": "Cuéntame qué necesitas, para quién es y qué problema quieres resolver.",
+      "budgetPlaceholder": "Ej.: 3.000.000 COP",
+      "deadlinePlaceholder": "Ej.: 2 meses",
+      "fields": {
+        "name": "Nombre",
+        "email": "Correo electrónico",
+        "company": "Empresa",
+        "type": "Tipo de proyecto",
+        "description": "Descripción de la necesidad",
+        "budget": "Presupuesto estimado",
+        "deadline": "Plazo esperado"
+      },
+      "types": {
+        "landing": "Landing Page",
+        "web": "Página web",
+        "system": "Sistema administrativo",
+        "mobile": "Aplicación móvil",
+        "automation": "Automatización",
+        "other": "Otro"
+      },
+      "errors": {
+        "name": "Escribe tu nombre.",
+        "email": "Escribe un correo válido, por ejemplo nombre@empresa.com.",
+        "type": "Elige el tipo de proyecto.",
+        "description": "Cuéntame un poco más (mínimo {min} caracteres)."
+      },
+      "sendWhatsapp": "Enviar por WhatsApp",
+      "sendEmail": "Enviar por correo",
+      "privacy": "Este formulario no guarda tus datos: al enviarlo se abre tu WhatsApp o tu correo con el mensaje listo, y tú decides si lo envías.",
+      "message": {
+        "intro": "Hola Alejandro, quiero solicitar una cotización.",
+        "subject": "Solicitud de cotización desde el portafolio"
+      },
+      "success": {
+        "title": "Tu mensaje está listo",
+        "whatsapp": "Abrí WhatsApp con tu solicitud redactada. Solo falta que pulses enviar.",
+        "email": "Abrí tu aplicación de correo con tu solicitud redactada. Solo falta que pulses enviar.",
+        "again": "Escribir otra solicitud"
+      }
+    }
+  },
   "ProjectDetail": {
     "back": "Todos los proyectos",
     "overview": "Descripción general",
@@ -174,5 +227,12 @@
     "sencillo": "Desarrollo sencillo",
     "complejo": "Desarrollo complejo",
     "investigacion": "Investigación"
+  },
+  "Footer": {
+    "tagline": "Desarrollo de aplicaciones web, móviles y sistemas a la medida desde Bucaramanga, Colombia.",
+    "navLabel": "Navegación del pie de página",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "rights": "Todos los derechos reservados."
   }
 }

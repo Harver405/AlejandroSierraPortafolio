@@ -113,15 +113,17 @@ export const conditions: ConditionGroup[] = [
     title: { es: "Pagos y entregas", en: "Payments and delivery" },
     items: {
       es: [
-        "El valor se determina según el alcance.",
-        "Los tiempos dependen de la complejidad.",
-        "Las condiciones de pago se establecen antes de comenzar.",
+        "Esquema estándar: 50 % de anticipo para iniciar y 50 % contra entrega, antes del despliegue en producción.",
+        "Precios expresados en pesos colombianos (COP). Como persona natural no responsable de IVA, no se aplica este impuesto.",
+        "El valor se determina según el alcance y los tiempos dependen de la complejidad.",
+        "Las condiciones de pago se confirman por escrito antes de comenzar.",
         "Los cambios de alcance pueden modificar costos y fechas.",
       ],
       en: [
-        "The price is set according to scope.",
-        "Timelines depend on complexity.",
-        "Payment terms are agreed before work begins.",
+        "Standard terms: 50% upfront to start and 50% on delivery, before the production deployment.",
+        "Prices are in Colombian pesos (COP). As an individual not registered for VAT (IVA), no VAT is charged.",
+        "The price is set by scope and timelines depend on complexity.",
+        "Payment terms are confirmed in writing before work begins.",
         "Scope changes may affect costs and dates.",
       ],
     },
@@ -132,14 +134,14 @@ export const conditions: ConditionGroup[] = [
     title: { es: "Propiedad y entrega", en: "Ownership and handover" },
     items: {
       es: [
-        "La entrega del código fuente se define en el acuerdo.",
+        "Una vez completado el pago total, la propiedad intelectual y el código fuente pasan a ser 100 % del cliente: no quedas atado al desarrollador si luego decides crecer con tu propio equipo.",
         "La documentación a entregar se define en el acuerdo.",
         "Se definen las credenciales y los accesos que recibe el cliente.",
         "Se respetan las licencias de terceros.",
         "Se establece el tratamiento de la información y los datos.",
       ],
       en: [
-        "Source code delivery is defined in the agreement.",
+        "Once the project is fully paid, the intellectual property and source code belong 100% to the client: you are not tied to the developer if you later grow your own team.",
         "The documentation to be delivered is defined in the agreement.",
         "The credentials and access the client receives are defined.",
         "Third-party licenses are respected.",

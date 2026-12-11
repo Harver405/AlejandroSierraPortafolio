@@ -92,7 +92,7 @@ export const contact = {
   /** Número en formato internacional sin "+" ni espacios (para wa.me). */
   whatsapp: "573182169446",
   phoneDisplay: "+57 318 216 9446",
-  email: "haralesiegar@gmail.com",
+  email: "harversierra236@gmail.com",
   github: null as string | null,
   linkedin: null as string | null,
 };

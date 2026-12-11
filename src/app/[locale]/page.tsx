@@ -1,21 +1,19 @@
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { About } from "@/components/sections/about";
 import { Conditions } from "@/components/sections/conditions";
+import { Contact } from "@/components/sections/contact";
 import { Hero } from "@/components/sections/hero";
 import { Packages } from "@/components/sections/packages";
 import { Process } from "@/components/sections/process";
 import { Projects } from "@/components/sections/projects";
 import { Services } from "@/components/sections/services";
-import { SectionPlaceholder } from "@/components/sections/section-placeholder";
 import { Technologies } from "@/components/sections/technologies";
-import { SECTION_IDS } from "@/lib/sections";
 import type { Locale } from "@/types";
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale: raw } = await params;
   const locale = raw as Locale;
   setRequestLocale(locale);
-  const nav = await getTranslations("Nav");
 
   return (
     <>
@@ -27,8 +25,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <Process locale={locale} />
       <Packages locale={locale} />
       <Conditions locale={locale} />
-      {/* Contacto: Sesión 9 */}
-      <SectionPlaceholder id={SECTION_IDS.contact} title={nav("contact")} session={9} />
+      <Contact />
     </>
   );
 }

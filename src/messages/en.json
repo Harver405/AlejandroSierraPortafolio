@@ -137,6 +137,59 @@
     "description": "What is worth agreeing on from the start so the project moves forward without surprises.",
     "disclaimer": "These terms are informational business guidelines, not a legal contract. Each project is formalized with its own agreement."
   },
+  "Contact": {
+    "eyebrow": "08 — Contact",
+    "title": "Have an idea or need a technology solution?",
+    "description": "Let's talk about your project. We can review your needs and find a technology solution that fits your goals.",
+    "emailLabel": "Email",
+    "whatsappGreeting": "Hi Alejandro, I saw your portfolio and would like to talk about a project.",
+    "location": "Bucaramanga, Colombia.",
+    "form": {
+      "title": "Request a quote",
+      "required": "Fields without a label are required.",
+      "optional": "optional",
+      "selectType": "Choose an option",
+      "descriptionPlaceholder": "Tell me what you need, who it is for and what problem you want to solve.",
+      "budgetPlaceholder": "E.g. 3,000,000 COP",
+      "deadlinePlaceholder": "E.g. 2 months",
+      "fields": {
+        "name": "Name",
+        "email": "Email",
+        "company": "Company",
+        "type": "Project type",
+        "description": "What you need",
+        "budget": "Estimated budget",
+        "deadline": "Expected timeline"
+      },
+      "types": {
+        "landing": "Landing Page",
+        "web": "Website",
+        "system": "Admin system",
+        "mobile": "Mobile app",
+        "automation": "Automation",
+        "other": "Other"
+      },
+      "errors": {
+        "name": "Enter your name.",
+        "email": "Enter a valid email, e.g. name@company.com.",
+        "type": "Choose the project type.",
+        "description": "Tell me a bit more (at least {min} characters)."
+      },
+      "sendWhatsapp": "Send via WhatsApp",
+      "sendEmail": "Send via email",
+      "privacy": "This form does not store your data: submitting it opens your WhatsApp or email app with the message ready, and you decide whether to send it.",
+      "message": {
+        "intro": "Hi Alejandro, I would like to request a quote.",
+        "subject": "Quote request from your portfolio"
+      },
+      "success": {
+        "title": "Your message is ready",
+        "whatsapp": "WhatsApp opened with your request written out. Just press send.",
+        "email": "Your email app opened with your request written out. Just press send.",
+        "again": "Write another request"
+      }
+    }
+  },
   "ProjectDetail": {
     "back": "All projects",
     "overview": "Overview",
@@ -174,5 +227,12 @@
     "sencillo": "Simple build",
     "complejo": "Complex build",
     "investigacion": "Research"
+  },
+  "Footer": {
+    "tagline": "Custom web apps, mobile apps and systems, built from Bucaramanga, Colombia.",
+    "navLabel": "Footer navigation",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved."
   }
 }
