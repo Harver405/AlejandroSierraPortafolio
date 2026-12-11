@@ -3,22 +3,51 @@
     "title": "Alejandro Sierra — Full Stack Software Developer",
     "description": "Web apps, mobile apps and custom systems for companies, institutions and organizations. Bucaramanga, Colombia."
   },
-  "Setup": {
-    "badge": "Session 2 — Visual system",
-    "title": "Visual system guide",
-    "intro": "Colors, typography, buttons, cards and labels used across the site. This page is temporary and will be replaced in Session 3.",
-    "colors": "Palette",
-    "typography": "Typography",
-    "displaySample": "I build technology that solves real problems.",
-    "bodySample": "Body text in Geist, with comfortable line height for reading on mobile and desktop.",
-    "buttons": "Buttons",
-    "primary": "Request a quote",
-    "secondary": "View projects",
-    "ghost": "Learn more",
-    "projects": "Projects: simple and complex builds",
-    "packages": "Packages and reference prices (COP)",
-    "switch": "Ver en español",
-    "referential": "Reference prices, subject to confirmation."
+  "Nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "packages": "Packages",
+    "contact": "Contact",
+    "quote": "Request a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "switchTo": "Switch to Spanish",
+    "skip": "Skip to content"
+  },
+  "Hero": {
+    "eyebrow": "Systems Engineer · UIS",
+    "title": "I build technology that solves real problems.",
+    "text": "I'm Alejandro Sierra, a Full Stack software developer. I design and build web apps, mobile apps and custom systems that help companies and organizations streamline their processes.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Let's talk about your project",
+    "whatsapp": "Or message me directly on WhatsApp",
+    "location": "Bucaramanga, Colombia",
+    "focusLabel": "What I build",
+    "focus": {
+      "web": "Web applications",
+      "mobile": "Mobile apps",
+      "systems": "Custom systems"
+    },
+    "diagram": {
+      "label": "Outline of a complete solution",
+      "caption": "Typical architecture of my projects",
+      "mobile": "Mobile app",
+      "web": "Web dashboard",
+      "api": "Business logic & API",
+      "auth": "Authentication & roles",
+      "db": "Database",
+      "integrations": "Payments, email & QR"
+    }
+  },
+  "Placeholder": {
+    "note": "This section will be built in Session {session}.",
+    "process": "How I work",
+    "conditions": "Terms of engagement"
   },
   "Complexity": {
     "sencillo": "Simple build",

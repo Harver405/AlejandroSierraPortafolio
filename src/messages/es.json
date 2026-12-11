@@ -3,22 +3,51 @@
     "title": "Alejandro Sierra — Desarrollador de Software Full Stack",
     "description": "Desarrollo de aplicaciones web, móviles y sistemas personalizados para empresas, instituciones y organizaciones. Bucaramanga, Colombia."
   },
-  "Setup": {
-    "badge": "Sesión 2 — Sistema visual",
-    "title": "Guía del sistema visual",
-    "intro": "Colores, tipografía, botones, tarjetas y etiquetas que usará todo el sitio. Esta página es temporal y se reemplazará en la Sesión 3.",
-    "colors": "Paleta",
-    "typography": "Tipografía",
-    "displaySample": "Construyo tecnología que resuelve problemas reales.",
-    "bodySample": "Texto de párrafo en Geist, con buen interlineado para lectura cómoda en móvil y escritorio.",
-    "buttons": "Botones",
-    "primary": "Solicitar cotización",
-    "secondary": "Ver proyectos",
-    "ghost": "Más información",
-    "projects": "Proyectos: sencillos y complejos",
-    "packages": "Paquetes y precios de referencia (COP)",
-    "switch": "View in English",
-    "referential": "Precios de referencia, sujetos a confirmación."
+  "Nav": {
+    "label": "Navegación principal",
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "services": "Servicios",
+    "projects": "Proyectos",
+    "technologies": "Tecnologías",
+    "packages": "Paquetes",
+    "contact": "Contacto",
+    "quote": "Solicitar cotización",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "switchTo": "Cambiar a inglés",
+    "skip": "Saltar al contenido"
+  },
+  "Hero": {
+    "eyebrow": "Ingeniero de Sistemas · UIS",
+    "title": "Construyo tecnología que resuelve problemas reales.",
+    "text": "Soy Alejandro Sierra, desarrollador de software Full Stack. Diseño y construyo aplicaciones web, móviles y sistemas personalizados que ayudan a empresas y organizaciones a optimizar sus procesos.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Hablemos de tu proyecto",
+    "whatsapp": "O escríbeme directamente por WhatsApp",
+    "location": "Bucaramanga, Colombia",
+    "focusLabel": "Lo que desarrollo",
+    "focus": {
+      "web": "Aplicaciones web",
+      "mobile": "Aplicaciones móviles",
+      "systems": "Sistemas a la medida"
+    },
+    "diagram": {
+      "label": "Esquema de una solución completa",
+      "caption": "Arquitectura típica de mis desarrollos",
+      "mobile": "App móvil",
+      "web": "Panel web",
+      "api": "Lógica de negocio y API",
+      "auth": "Autenticación y roles",
+      "db": "Base de datos",
+      "integrations": "Pagos, correo y QR"
+    }
+  },
+  "Placeholder": {
+    "note": "Esta sección se construye en la Sesión {session}.",
+    "process": "Cómo trabajo",
+    "conditions": "Condiciones de contratación"
   },
   "Complexity": {
     "sencillo": "Desarrollo sencillo",
