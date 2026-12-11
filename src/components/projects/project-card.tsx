@@ -1,5 +1,5 @@
+import { ArrowUpRight, Lock } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
 import { ComplexityBadge } from "@/components/ui/complexity-badge";
 import { cn } from "@/lib/cn";
@@ -27,13 +27,21 @@ export async function ProjectCard({ project, locale }: { project: Project; local
     ? (project.status as VisibleStatus)
     : null;
 
+  // Por ahora las tarjetas no llevan a la página de detalle: si hay enlace público se abre
+  // el sitio del proyecto; si no, se indica que la demo es reservada.
+  const url = project.demoUrl;
+
   return (
     <article
       aria-labelledby={`project-${project.slug}`}
       className={cn(
         "group relative flex h-full flex-col overflow-hidden rounded-card border bg-surface shadow-card",
-        "transition-[border-color,transform] duration-300 ease-out-soft hover:-translate-y-0.5",
-        isComplex ? "border-cyan/25 hover:border-cyan/50" : "border-line hover:border-line-strong",
+        isComplex ? "border-cyan/25" : "border-line",
+        url &&
+          cn(
+            "transition-[border-color,transform] duration-300 ease-out-soft hover:-translate-y-0.5",
+            isComplex ? "hover:border-cyan/50" : "hover:border-line-strong",
+          ),
       )}
     >
       {/* Franja superior: cian en desarrollos complejos, neutra en sencillos */}
@@ -51,13 +59,20 @@ export async function ProjectCard({ project, locale }: { project: Project; local
         </div>
 
         <h3 id={`project-${project.slug}`} className="mt-4 text-h3 text-frost">
-            <Link
-              href={{ pathname: "/proyectos/[slug]", params: { slug: project.slug } }}
+          {url ? (
+            <a
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
               className="after:absolute after:inset-0 after:z-20 after:rounded-card focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-cyan"
             >
               {project.name[locale]}
-            </Link>
-          </h3>
+              <span className="sr-only"> ({t("opensNewTab")})</span>
+            </a>
+          ) : (
+            project.name[locale]
+          )}
+        </h3>
         <p className="mt-1 text-sm text-cyan">
           {project.category[locale]}
           {project.context && <span className="text-slate-blue"> · {project.context[locale]}</span>}
@@ -82,8 +97,7 @@ export async function ProjectCard({ project, locale }: { project: Project; local
           )}
 
           <div className="mt-5 flex items-center justify-between gap-3 border-t border-line pt-4 text-xs text-slate-blue">
-            <span>{t("features", { count: project.features[locale].length })}</span>
-            {status && (
+            {status ? (
               <span className="inline-flex items-center gap-1.5">
                 <span
                   aria-hidden
@@ -94,8 +108,25 @@ export async function ProjectCard({ project, locale }: { project: Project; local
                 />
                 {t(`status.${status}`)}
               </span>
+            ) : (
+              <span />
+            )}
+            {url ? (
+              <span className="inline-flex items-center gap-1 font-medium text-cyan">
+                {t("viewSite")}
+                <ArrowUpRight
+                  aria-hidden
+                  className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                />
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-1.5 text-right">
+                <Lock aria-hidden className="size-3.5 shrink-0" />
+                {t("private")}
+              </span>
             )}
           </div>
+          {!url && <p className="mt-2 text-right text-xs text-slate-blue/80">{t("privateNote")}</p>}
         </div>
       </div>
     </article>

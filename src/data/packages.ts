@@ -31,7 +31,7 @@ export const packages: Package[] = [
     complexity: "sencillo",
     name: { es: "Landing Page", en: "Landing Page" },
     summary: {
-      es: "Una página de una sola sección para presentar tu negocio y convertir visitas en contactos por WhatsApp.",
+      es: "Una sola página para presentar tu negocio y convertir visitas en contactos por WhatsApp.",
       en: "A single-page site that presents your business and turns visits into WhatsApp contacts.",
     },
     audience: {

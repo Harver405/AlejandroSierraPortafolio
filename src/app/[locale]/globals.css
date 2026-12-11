@@ -42,6 +42,14 @@
 
   /* Animaciones */
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Carrusel continuo de logos (sección Tecnologías) */
+  --animate-marquee: marquee 45s linear infinite;
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 @layer base {
@@ -118,6 +126,11 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   *,

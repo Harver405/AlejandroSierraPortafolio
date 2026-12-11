@@ -98,18 +98,44 @@
     "more": "+{count}",
     "screenshotPending": "Captura pendiente",
     "researchTitle": "Investigación",
-    "researchApproach": "Enfoques"
+    "researchApproach": "Enfoques",
+    "viewSite": "Ver sitio",
+    "opensNewTab": "se abre en una pestaña nueva",
+    "private": "Proyecto privado",
+    "privateNote": "Demo reservada por confidencialidad del cliente.",
+    "researchPending": "Documento aún no publicado."
   },
   "Technologies": {
     "eyebrow": "04 — Tecnologías",
     "title": "Herramientas con las que construyo.",
-    "description": "El stack que he usado en proyectos reales, organizado por área. Elijo la tecnología según lo que necesita cada proyecto.",
-    "note": "Sin porcentajes ni niveles inventados: estas son las herramientas que uso en mis desarrollos."
+    "description": "Lenguajes, frameworks y servicios que he usado en proyectos reales. Elijo la tecnología según lo que necesita cada proyecto.",
+    "note": "Sin porcentajes ni niveles inventados: estas son las herramientas que uso en mis desarrollos.",
+    "carouselLabel": "Tecnologías que utilizo"
   },
   "Process": {
     "eyebrow": "05 — Cómo trabajo",
     "title": "Un proceso claro, de la idea al soporte.",
     "description": "Cada proyecto pasa por las mismas etapas para que sepas qué se está haciendo y qué sigue."
+  },
+  "Packages": {
+    "eyebrow": "06 — Paquetes",
+    "title": "Paquetes claros, precios de referencia.",
+    "description": "Cuatro puntos de partida según el tipo de proyecto. El valor final se define después de revisar juntos el alcance.",
+    "from": "Desde",
+    "referential": "valor de referencia",
+    "includes": "Incluye",
+    "includesScope": "Incluye, según el alcance",
+    "cta": "Solicitar cotización",
+    "customNote": "Los sistemas complejos se cotizan de forma individual según sus requerimientos.",
+    "extrasTitle": "Servicios complementarios",
+    "extrasDescription": "Para después de la entrega o para sumar a un proyecto en curso.",
+    "byScope": "Según alcance"
+  },
+  "Conditions": {
+    "eyebrow": "07 — Condiciones",
+    "title": "Condiciones de contratación.",
+    "description": "Lo que conviene acordar desde el inicio para que el proyecto avance sin sorpresas.",
+    "disclaimer": "Estas condiciones son lineamientos comerciales informativos, no un contrato jurídico. Cada proyecto se formaliza con su propio acuerdo."
   },
   "ProjectDetail": {
     "back": "Todos los proyectos",

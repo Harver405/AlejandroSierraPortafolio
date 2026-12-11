@@ -98,18 +98,44 @@
     "more": "+{count}",
     "screenshotPending": "Screenshot pending",
     "researchTitle": "Research",
-    "researchApproach": "Focus areas"
+    "researchApproach": "Focus areas",
+    "viewSite": "Visit site",
+    "opensNewTab": "opens in a new tab",
+    "private": "Private project",
+    "privateNote": "Demo withheld for client confidentiality.",
+    "researchPending": "Document not yet published."
   },
   "Technologies": {
     "eyebrow": "04 — Technologies",
     "title": "The tools I build with.",
-    "description": "The stack I have used in real projects, grouped by area. I pick the technology each project needs.",
-    "note": "No made-up percentages or skill levels: these are the tools I use in my work."
+    "description": "Languages, frameworks and services I have used in real projects. I pick the technology each project needs.",
+    "note": "No made-up percentages or skill levels: these are the tools I use in my work.",
+    "carouselLabel": "Technologies I use"
   },
   "Process": {
     "eyebrow": "05 — How I work",
     "title": "A clear process, from idea to support.",
     "description": "Every project goes through the same stages, so you always know what is being done and what comes next."
+  },
+  "Packages": {
+    "eyebrow": "06 — Packages",
+    "title": "Clear packages, reference prices.",
+    "description": "Four starting points depending on the type of project. The final price is set after we review the scope together.",
+    "from": "From",
+    "referential": "reference price",
+    "includes": "Includes",
+    "includesScope": "Includes, depending on scope",
+    "cta": "Request a quote",
+    "customNote": "Complex systems are quoted individually based on their requirements.",
+    "extrasTitle": "Complementary services",
+    "extrasDescription": "For after delivery, or to add to an ongoing project.",
+    "byScope": "Depends on scope"
+  },
+  "Conditions": {
+    "eyebrow": "07 — Terms",
+    "title": "Terms of engagement.",
+    "description": "What is worth agreeing on from the start so the project moves forward without surprises.",
+    "disclaimer": "These terms are informational business guidelines, not a legal contract. Each project is formalized with its own agreement."
   },
   "ProjectDetail": {
     "back": "All projects",

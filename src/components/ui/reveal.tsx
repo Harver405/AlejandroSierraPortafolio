@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import type { ReactNode } from "react";
 
 interface RevealProps {
@@ -12,15 +12,16 @@ interface RevealProps {
   onMount?: boolean;
 }
 
-/** Aparición suave (opacidad + desplazamiento corto). Desactivada con prefers-reduced-motion. */
+/**
+ * Aparición suave (opacidad + desplazamiento corto).
+ * Con prefers-reduced-motion el CSS global ([data-reveal]) lo deja visible y quieto. Se resuelve
+ * en CSS y no con useReducedMotion para que el HTML del servidor y el del cliente coincidan.
+ */
 export function Reveal({ children, delay = 0, className, onMount = false }: RevealProps) {
-  const reduce = useReducedMotion();
-
-  if (reduce) return <div className={className}>{children}</div>;
-
   const visible = { opacity: 1, y: 0 };
   return (
     <motion.div
+      data-reveal
       className={className}
       initial={{ opacity: 0, y: 14 }}
       {...(onMount

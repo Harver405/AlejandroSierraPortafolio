@@ -1,6 +1,5 @@
-import { BookOpen } from "lucide-react";
+import { BookOpen, Lock } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { ComplexityBadge } from "@/components/ui/complexity-badge";
 import type { Locale, Project } from "@/types";
 
@@ -26,17 +25,16 @@ export async function ResearchCard({ project, locale }: { project: Project; loca
             <ComplexityBadge complexity={project.complexity} kind={project.kind} />
           </div>
           <h3 id={`project-${project.slug}`} className="mt-4 text-h3 text-frost sm:text-2xl">
-            <Link
-              href={{ pathname: "/proyectos/[slug]", params: { slug: project.slug } }}
-              className="after:absolute after:inset-0 after:z-20 after:rounded-card focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-cyan"
-            >
-              {project.name[locale]}
-            </Link>
+            {project.name[locale]}
           </h3>
           {project.context && (
             <p className="mt-2 text-sm text-[#93b4f8]">{project.context[locale]}</p>
           )}
           <p className="mt-5 text-slate-blue">{project.description[locale]}</p>
+          <p className="mt-5 inline-flex items-center gap-1.5 text-xs text-slate-blue">
+            <Lock aria-hidden className="size-3.5" />
+            {t("researchPending")}
+          </p>
         </div>
 
         <div>
