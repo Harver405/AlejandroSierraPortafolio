@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { Badge } from "@/components/ui/badge";
 import { ComplexityBadge } from "@/components/ui/complexity-badge";
 import { cn } from "@/lib/cn";
@@ -44,8 +45,13 @@ export async function ProjectCard({ project, locale }: { project: Project; local
         </div>
 
         <h3 id={`project-${project.slug}`} className="mt-4 text-h3 text-frost">
-          {project.name[locale]}
-        </h3>
+            <Link
+              href={{ pathname: "/proyectos/[slug]", params: { slug: project.slug } }}
+              className="after:absolute after:inset-0 after:z-20 after:rounded-card focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-cyan"
+            >
+              {project.name[locale]}
+            </Link>
+          </h3>
         <p className="mt-1 text-sm text-cyan">
           {project.category[locale]}
           {project.context && <span className="text-slate-blue"> · {project.context[locale]}</span>}

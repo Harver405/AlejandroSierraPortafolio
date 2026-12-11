@@ -285,6 +285,25 @@ export const projects: Project[] = [
         "Rate limiting to protect the services",
       ],
     },
+    // Arquitectura tomada de la estructura del repositorio aseduis-tickets. Pendiente de validación.
+    architecture: {
+      es: [
+        "Frontend estático en HTML, CSS y JavaScript: páginas públicas de compra y panel administrativo.",
+        "Funciones serverless en Vercel para la API pública, la administración y los webhooks.",
+        "Supabase como base de datos y autenticación del personal, con roles por perfil.",
+        "Consulta a la base de datos de afiliados para verificar socios activos por cédula.",
+        "Pasarela Bold con confirmación de pagos mediante webhook firmado.",
+        "Generación de entradas en PDF con código QR (pdf-lib y qrcode).",
+      ],
+      en: [
+        "Static frontend in HTML, CSS and JavaScript: public purchase pages and admin panel.",
+        "Serverless functions on Vercel for the public API, administration and webhooks.",
+        "Supabase as database and staff authentication, with profile-based roles.",
+        "Lookup against the members database to verify active members by national ID.",
+        "Bold payment gateway with payment confirmation through a signed webhook.",
+        "PDF ticket generation with QR codes (pdf-lib and qrcode).",
+      ],
+    },
     stack: ["HTML", "CSS", "JavaScript", "Supabase", "Vercel", "Bold", "pdf-lib", "QRCode"],
     status: "por-confirmar",
     demoUrl: null,
@@ -392,6 +411,13 @@ export const projects: Project[] = [
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug);
+}
+
+/** Proyecto anterior y siguiente (circular) para la navegación del detalle. */
+export function getAdjacentProjects(slug: string): { prev: Project; next: Project } {
+  const i = projects.findIndex((p) => p.slug === slug);
+  const n = projects.length;
+  return { prev: projects[(i - 1 + n) % n], next: projects[(i + 1) % n] };
 }
 
 export const commercialProjects = projects.filter((p) => p.kind === "comercial");

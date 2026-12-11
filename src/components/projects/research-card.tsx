@@ -1,5 +1,6 @@
 import { BookOpen } from "lucide-react";
 import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { ComplexityBadge } from "@/components/ui/complexity-badge";
 import type { Locale, Project } from "@/types";
 
@@ -10,22 +11,27 @@ export async function ResearchCard({ project, locale }: { project: Project; loca
   return (
     <article
       aria-labelledby={`project-${project.slug}`}
-      className="relative overflow-hidden rounded-card border border-electric/35 bg-linear-to-br from-electric/12 via-surface to-surface p-6 shadow-card sm:p-8 lg:p-10"
+      className="relative isolate overflow-hidden rounded-card border border-electric/35 bg-linear-to-br from-electric/12 via-surface to-surface p-6 shadow-card sm:p-8 lg:p-10"
     >
       <BookOpen
         aria-hidden
-        className="pointer-events-none absolute -top-6 -right-6 size-40 text-electric/[0.07]"
+        className="pointer-events-none absolute -top-6 -right-6 -z-10 size-40 text-electric/[0.07]"
         strokeWidth={1}
       />
 
-      <div className="relative grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:gap-12">
+      <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:gap-12">
         <div>
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-mono text-sm text-slate-blue">{project.number}</span>
             <ComplexityBadge complexity={project.complexity} kind={project.kind} />
           </div>
           <h3 id={`project-${project.slug}`} className="mt-4 text-h3 text-frost sm:text-2xl">
-            {project.name[locale]}
+            <Link
+              href={{ pathname: "/proyectos/[slug]", params: { slug: project.slug } }}
+              className="after:absolute after:inset-0 after:z-20 after:rounded-card focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-cyan"
+            >
+              {project.name[locale]}
+            </Link>
           </h3>
           {project.context && (
             <p className="mt-2 text-sm text-[#93b4f8]">{project.context[locale]}</p>

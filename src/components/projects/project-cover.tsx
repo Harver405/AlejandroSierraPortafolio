@@ -9,18 +9,27 @@ interface ProjectCoverProps {
   pendingLabel: string;
   className?: string;
   sizes?: string;
+  /** Clases de proporción/alto. Por defecto 16:10. */
+  aspect?: string;
 }
 
 /**
  * Imagen principal del proyecto. Mientras no haya captura real muestra un
  * espacio provisional claramente identificado (nunca una imagen genérica).
  */
-export function ProjectCover({ project, locale, pendingLabel, className, sizes }: ProjectCoverProps) {
+export function ProjectCover({
+  project,
+  locale,
+  pendingLabel,
+  className,
+  sizes,
+  aspect = "aspect-[16/10]",
+}: ProjectCoverProps) {
   const { cover } = project;
 
   if (!cover.placeholder) {
     return (
-      <div className={cn("relative aspect-[16/10] overflow-hidden bg-surface-raised", className)}>
+      <div className={cn("relative overflow-hidden bg-surface-raised", aspect, className)}>
         <Image
           src={cover.src}
           alt={cover.alt[locale]}
@@ -37,7 +46,8 @@ export function ProjectCover({ project, locale, pendingLabel, className, sizes }
       role="img"
       aria-label={cover.alt[locale]}
       className={cn(
-        "relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-graphite",
+        "relative flex items-center justify-center overflow-hidden bg-graphite",
+        aspect,
         className,
       )}
     >

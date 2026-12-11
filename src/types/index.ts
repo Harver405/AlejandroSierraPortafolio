@@ -43,6 +43,10 @@ export interface Project {
   /** Solución implementada. null = pendiente de documentar. */
   solution: Localized | null;
   features: Localized<string[]>;
+  /** Arquitectura general, solo si puede documentarse con certeza. null = por documentar. */
+  architecture?: Localized<string[]> | null;
+  /** Aprendizajes y aspectos técnicos relevantes. null = por documentar. */
+  learnings?: Localized<string[]> | null;
   stack: string[];
   status: ProjectStatus;
   /** Enlace de demostración. null = no existe o no se ha confirmado. */
