@@ -44,6 +44,34 @@
       "integrations": "Pagos, correo y QR"
     }
   },
+  "About": {
+    "eyebrow": "01 — Sobre mí",
+    "title": "De la necesidad operativa a la herramienta que la resuelve.",
+    "p1": "Soy Ingeniero de Sistemas de la Universidad Industrial de Santander (UIS) y desarrollador de software Full Stack. Trabajo con empresas, instituciones y organizaciones que necesitan convertir sus procesos en herramientas digitales claras, funcionales y fáciles de usar.",
+    "p2": "No me limito a hacer páginas web. Me encargo de la solución completa: entiendo la necesidad y defino el alcance, diseño las interfaces, programo la lógica de negocio, modelo la base de datos, conecto los servicios externos y dejo el sistema funcionando en producción.",
+    "p3": "Así he construido carnets digitales, sistemas de citas, plataformas de encuestas, boletería con pagos en línea y herramientas de cotización.",
+    "experience": "{years} años construyendo plataformas web completas",
+    "education": "Formación",
+    "complementary": "Estudios complementarios",
+    "specialties": "Especialidades",
+    "softSkills": "Habilidades personales",
+    "focus": {
+      "fullstack": "Desarrollo Full Stack",
+      "web": "Desarrollo web",
+      "mobile": "Aplicaciones móviles",
+      "admin": "Sistemas administrativos",
+      "automation": "Automatización de procesos",
+      "data": "Bases de datos e integraciones"
+    }
+  },
+  "Services": {
+    "eyebrow": "02 — Servicios",
+    "title": "Soluciones completas, no solo pantallas.",
+    "description": "Cinco áreas de trabajo que se combinan según lo que tu organización necesita.",
+    "ctaTitle": "¿Tu necesidad no encaja en una categoría?",
+    "ctaText": "Cuéntame qué proceso quieres mejorar y lo analizamos juntos.",
+    "ctaButton": "Solicitar cotización"
+  },
   "Placeholder": {
     "note": "Esta sección se construye en la Sesión {session}.",
     "process": "Cómo trabajo",

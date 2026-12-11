@@ -44,6 +44,34 @@
       "integrations": "Payments, email & QR"
     }
   },
+  "About": {
+    "eyebrow": "01 — About",
+    "title": "From an operational need to the tool that solves it.",
+    "p1": "I'm a Systems Engineer from Universidad Industrial de Santander (UIS) and a Full Stack software developer. I work with companies, institutions and organizations that need to turn their processes into clear, functional and easy-to-use digital tools.",
+    "p2": "I don't just build websites. I take care of the complete solution: I understand the need and define the scope, design the interfaces, write the business logic, model the database, connect external services and leave the system running in production.",
+    "p3": "That's how I've built digital ID cards, appointment systems, survey platforms, ticketing with online payments and quoting tools.",
+    "experience": "{years} years building complete web platforms",
+    "education": "Education",
+    "complementary": "Complementary studies",
+    "specialties": "Specialties",
+    "softSkills": "Soft skills",
+    "focus": {
+      "fullstack": "Full Stack development",
+      "web": "Web development",
+      "mobile": "Mobile apps",
+      "admin": "Administrative systems",
+      "automation": "Process automation",
+      "data": "Databases & integrations"
+    }
+  },
+  "Services": {
+    "eyebrow": "02 — Services",
+    "title": "Complete solutions, not just screens.",
+    "description": "Five areas of work, combined according to what your organization needs.",
+    "ctaTitle": "Your need doesn't fit a category?",
+    "ctaText": "Tell me which process you want to improve and we'll analyze it together.",
+    "ctaButton": "Request a quote"
+  },
   "Placeholder": {
     "note": "This section will be built in Session {session}.",
     "process": "How I work",
