@@ -72,6 +72,32 @@
     "ctaText": "Cuéntame qué proceso quieres mejorar y lo analizamos juntos.",
     "ctaButton": "Solicitar cotización"
   },
+  "Projects": {
+    "eyebrow": "03 — Proyectos",
+    "title": "Desarrollos reales, de herramientas puntuales a sistemas completos.",
+    "description": "Cada proyecto indica su nivel de complejidad para que veas el tipo de solución que puedo construir según tu necesidad.",
+    "legend": {
+      "complejo": "Sistemas con backend, base de datos, roles, integraciones y varias interfaces.",
+      "sencillo": "Herramientas puntuales con alcance acotado, rápidas de implementar."
+    },
+    "filter": {
+      "label": "Filtrar proyectos",
+      "all": "Todos",
+      "complejo": "Complejos",
+      "sencillo": "Sencillos"
+    },
+    "status": {
+      "en-desarrollo": "En desarrollo",
+      "en-produccion": "En producción",
+      "finalizado": "Finalizado",
+      "investigacion": "Investigación"
+    },
+    "features": "{count} funcionalidades",
+    "more": "+{count}",
+    "screenshotPending": "Captura pendiente",
+    "researchTitle": "Investigación",
+    "researchApproach": "Enfoques"
+  },
   "Placeholder": {
     "note": "Esta sección se construye en la Sesión {session}.",
     "process": "Cómo trabajo",

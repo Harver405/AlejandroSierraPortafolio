@@ -48,8 +48,10 @@ export const complementaryStudies: EducationItem[] = [
   },
   {
     institution: "SENA",
-    // Nombre del curso pendiente de confirmar.
-    degree: { es: "Estudio complementario", en: "Complementary course" },
+    degree: {
+      es: "Análisis exploratorio de datos en Python",
+      en: "Exploratory data analysis in Python",
+    },
     date: { es: "Octubre de 2024", en: "October 2024" },
   },
 ];

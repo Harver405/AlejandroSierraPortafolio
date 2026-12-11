@@ -72,6 +72,32 @@
     "ctaText": "Tell me which process you want to improve and we'll analyze it together.",
     "ctaButton": "Request a quote"
   },
+  "Projects": {
+    "eyebrow": "03 — Projects",
+    "title": "Real builds, from focused tools to complete systems.",
+    "description": "Each project shows its complexity level, so you can see the kind of solution I can build for your needs.",
+    "legend": {
+      "complejo": "Systems with backend, database, roles, integrations and multiple interfaces.",
+      "sencillo": "Focused tools with a limited scope, quick to implement."
+    },
+    "filter": {
+      "label": "Filter projects",
+      "all": "All",
+      "complejo": "Complex",
+      "sencillo": "Simple"
+    },
+    "status": {
+      "en-desarrollo": "In development",
+      "en-produccion": "In production",
+      "finalizado": "Completed",
+      "investigacion": "Research"
+    },
+    "features": "{count} features",
+    "more": "+{count}",
+    "screenshotPending": "Screenshot pending",
+    "researchTitle": "Research",
+    "researchApproach": "Focus areas"
+  },
   "Placeholder": {
     "note": "This section will be built in Session {session}.",
     "process": "How I work",

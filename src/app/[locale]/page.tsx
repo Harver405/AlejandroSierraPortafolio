@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { About } from "@/components/sections/about";
 import { Hero } from "@/components/sections/hero";
+import { Projects } from "@/components/sections/projects";
 import { Services } from "@/components/sections/services";
 import { SectionPlaceholder } from "@/components/sections/section-placeholder";
 import { SECTION_IDS } from "@/lib/sections";
@@ -18,8 +19,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <Hero />
       <About locale={locale} />
       <Services locale={locale} />
+      <Projects locale={locale} />
       {/* Secciones pendientes: se reemplazan en sus sesiones correspondientes */}
-      <SectionPlaceholder id={SECTION_IDS.projects} title={nav("projects")} session={5} />
       <SectionPlaceholder id={SECTION_IDS.technologies} title={nav("technologies")} session={7} />
       <SectionPlaceholder id={SECTION_IDS.process} title={ph("process")} session={7} />
       <SectionPlaceholder id={SECTION_IDS.packages} title={nav("packages")} session={8} />
