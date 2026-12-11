@@ -234,5 +234,20 @@
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "rights": "All rights reserved."
+  },
+  "OpenGraph": {
+    "eyebrow": "Systems Engineer · Bucaramanga, Colombia",
+    "title": "Custom web apps, mobile apps and systems",
+    "subtitle": "Full Stack development with Next.js, React Native and Supabase."
+  },
+  "NotFound": {
+    "title": "This page doesn't exist or has moved.",
+    "description": "Check the link or go back home to see my services and projects.",
+    "home": "Back to home",
+    "projects": "See projects",
+    "metaTitle": "Page not found"
+  },
+  "Schema": {
+    "jobTitle": "Full Stack Software Developer"
   }
 }

@@ -123,6 +123,12 @@
   mask-image: radial-gradient(ellipse at 50% 0%, black 30%, transparent 75%);
 }
 
+/* Rendimiento: las secciones fuera de pantalla no se pintan hasta acercarse al viewport. */
+main > section:not(:first-of-type) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -28,7 +28,7 @@ export function Logo({ tone = "light", className, priority }: LogoProps) {
       width={FULL.width}
       height={FULL.height}
       priority={priority}
-      className={cn("h-9 w-auto", className)}
+      className={cn("w-auto", className ?? "h-9")}
     />
   );
 }
@@ -47,7 +47,7 @@ export function LogoMark({ tone = "light", className, priority, decorative }: Lo
       width={MARK.width}
       height={MARK.height}
       priority={priority}
-      className={cn("h-8 w-auto", className)}
+      className={cn("w-auto", className ?? "h-8")}
     />
   );
 }

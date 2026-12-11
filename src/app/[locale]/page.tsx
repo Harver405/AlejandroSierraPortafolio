@@ -8,6 +8,7 @@ import { Process } from "@/components/sections/process";
 import { Projects } from "@/components/sections/projects";
 import { Services } from "@/components/sections/services";
 import { Technologies } from "@/components/sections/technologies";
+import { JsonLd } from "@/components/seo/json-ld";
 import type { Locale } from "@/types";
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
@@ -17,6 +18,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
+      <JsonLd locale={locale} />
       <Hero />
       <About locale={locale} />
       <Services locale={locale} />

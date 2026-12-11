@@ -9,7 +9,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "ProjectDetail" });
   return {
-    title: `${t("listTitle")} — Alejandro Sierra`,
+    title: t("listTitle"),
     alternates: {
       canonical: locale === "es" ? "/es/proyectos" : "/en/projects",
       languages: { es: "/es/proyectos", en: "/en/projects", "x-default": "/es/proyectos" },

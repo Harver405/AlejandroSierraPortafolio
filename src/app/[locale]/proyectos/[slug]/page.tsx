@@ -26,7 +26,7 @@ export async function generateMetadata({
   const project = getProjectBySlug(slug);
   if (!project) return {};
 
-  const title = `${project.name[locale]} — Alejandro Sierra`;
+  const title = project.name[locale];
   const description = project.description[locale];
 
   return {
@@ -41,6 +41,8 @@ export async function generateMetadata({
       },
     },
     openGraph: { title, description, type: "article" },
+    // Mientras las fichas no estén enlazadas desde el sitio, no se indexan.
+    robots: { index: false, follow: true },
   };
 }
 

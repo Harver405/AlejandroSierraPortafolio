@@ -23,12 +23,12 @@ export async function Footer() {
           <p className="font-mono text-xs tracking-[0.16em] text-slate-blue uppercase">
             {t("navTitle")}
           </p>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
             {NAV_ITEMS.map((item) => (
               <li key={item}>
                 <a
                   href={`/${locale}#${SECTION_IDS[item]}`}
-                  className="text-frost/80 transition-colors hover:text-cyan"
+                  className="inline-block py-1 text-frost/80 transition-colors hover:text-cyan"
                 >
                   {nav(item)}
                 </a>
@@ -41,13 +41,13 @@ export async function Footer() {
           <p className="font-mono text-xs tracking-[0.16em] text-slate-blue uppercase">
             {t("contactTitle")}
           </p>
-          <ul className="mt-4 space-y-2 text-sm">
+          <ul className="mt-4 space-y-1 text-sm">
             <li>
               <a
                 href={whatsappUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-frost/80 transition-colors hover:text-cyan"
+                className="inline-block py-1 text-frost/80 transition-colors hover:text-cyan"
               >
                 WhatsApp · {contact.phoneDisplay}
               </a>
@@ -55,7 +55,7 @@ export async function Footer() {
             <li>
               <a
                 href={`mailto:${contact.email}`}
-                className="break-all text-frost/80 transition-colors hover:text-cyan"
+                className="inline-block py-1 break-all text-frost/80 transition-colors hover:text-cyan"
               >
                 {contact.email}
               </a>

@@ -48,13 +48,13 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             lang={l}
             onClick={() => switchTo(l)}
             aria-pressed={active}
-            aria-label={l === "es" ? "Español" : "English"}
             className={cn(
               "h-full rounded-[0.5rem] px-2.5 uppercase transition-colors duration-200",
               active ? "bg-surface-raised text-frost" : "text-slate-blue hover:text-frost",
             )}
           >
             {l}
+            <span className="sr-only"> ({l === "es" ? "Español" : "English"})</span>
           </button>
         );
       })}

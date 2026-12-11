@@ -32,7 +32,7 @@ export function Navbar() {
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    const onResize = () => window.innerWidth >= 1024 && setOpen(false);
+    const onResize = () => window.innerWidth >= 1280 && setOpen(false);
     window.addEventListener("keydown", onKey);
     window.addEventListener("resize", onResize);
     return () => {
@@ -57,12 +57,12 @@ export function Navbar() {
         {t("skip")}
       </a>
 
-      <div className="container-site flex h-16 items-center justify-between gap-4 lg:h-18">
+      <div className="container-site flex h-16 items-center justify-between gap-3 xl:h-18">
         <a href={href(SECTION_IDS.home)} className="shrink-0 rounded-sm" aria-label="Alejandro Sierra — Inicio">
-          <Logo priority className="h-8 lg:h-9" />
+          <Logo priority className="h-6 min-[360px]:h-8 xl:h-9" />
         </a>
 
-        <nav aria-label={t("label")} className="hidden lg:block">
+        <nav aria-label={t("label")} className="hidden xl:block">
           <ul className="flex items-center gap-1">
             {NAV_ITEMS.map((item) => (
               <li key={item}>
@@ -90,7 +90,7 @@ export function Navbar() {
             aria-expanded={open}
             aria-controls={menuId}
             aria-label={open ? t("closeMenu") : t("openMenu")}
-            className="inline-flex size-10 items-center justify-center rounded-control border border-line text-frost lg:hidden"
+            className="inline-flex size-10 items-center justify-center rounded-control border border-line text-frost xl:hidden"
           >
             {open ? <X aria-hidden className="size-5" /> : <Menu aria-hidden className="size-5" />}
           </button>
@@ -106,7 +106,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-line lg:hidden"
+            className="overflow-hidden border-t border-line xl:hidden"
           >
             <ul className="container-site flex flex-col py-4">
               {NAV_ITEMS.map((item) => (

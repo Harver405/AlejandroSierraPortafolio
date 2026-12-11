@@ -234,5 +234,20 @@
     "navTitle": "Secciones",
     "contactTitle": "Contacto",
     "rights": "Todos los derechos reservados."
+  },
+  "OpenGraph": {
+    "eyebrow": "Ingeniero de Sistemas · Bucaramanga, Colombia",
+    "title": "Aplicaciones web, móviles y sistemas a la medida",
+    "subtitle": "Desarrollo Full Stack con Next.js, React Native y Supabase."
+  },
+  "NotFound": {
+    "title": "Esta página no existe o cambió de dirección.",
+    "description": "Revisa el enlace o vuelve al inicio para conocer mis servicios y proyectos.",
+    "home": "Volver al inicio",
+    "projects": "Ver proyectos",
+    "metaTitle": "Página no encontrada"
+  },
+  "Schema": {
+    "jobTitle": "Desarrollador de Software Full Stack"
   }
 }
