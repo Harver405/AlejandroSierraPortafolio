@@ -11,6 +11,8 @@ interface ProjectCoverProps {
   sizes?: string;
   /** Clases de proporción/alto. Por defecto 16:10. */
   aspect?: string;
+  /** Imagen principal visible al cargar (detalle): sin carga diferida y con prioridad alta. */
+  eager?: boolean;
 }
 
 /**
@@ -24,6 +26,7 @@ export function ProjectCover({
   className,
   sizes,
   aspect = "aspect-[16/10]",
+  eager = false,
 }: ProjectCoverProps) {
   const { cover } = project;
 
@@ -35,7 +38,8 @@ export function ProjectCover({
           alt={cover.alt[locale]}
           fill
           sizes={sizes ?? "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"}
-          className="object-cover"
+          className="object-cover object-top"
+          {...(eager ? { loading: "eager" as const, fetchPriority: "high" as const } : {})}
         />
       </div>
     );

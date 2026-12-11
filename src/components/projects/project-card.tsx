@@ -9,7 +9,13 @@ import { ProjectCover } from "./project-cover";
 const MAX_STACK = 5;
 
 /** Estados que se muestran. "por-confirmar" no se muestra para no publicar datos sin validar. */
-const VISIBLE_STATUS = ["en-desarrollo", "en-produccion", "finalizado"] as const;
+const VISIBLE_STATUS = [
+  "en-desarrollo",
+  "listo-lanzamiento",
+  "en-lanzamiento",
+  "en-produccion",
+  "finalizado",
+] as const;
 type VisibleStatus = (typeof VISIBLE_STATUS)[number];
 
 export async function ProjectCard({ project, locale }: { project: Project; locale: Locale }) {
@@ -83,7 +89,7 @@ export async function ProjectCard({ project, locale }: { project: Project; local
                   aria-hidden
                   className={cn(
                     "size-1.5 rounded-full",
-                    status === "en-desarrollo" ? "bg-electric" : "bg-cyan",
+                    status === "en-produccion" || status === "finalizado" ? "bg-cyan" : "bg-electric",
                   )}
                 />
                 {t(`status.${status}`)}

@@ -88,6 +88,8 @@
     },
     "status": {
       "en-desarrollo": "In development",
+      "listo-lanzamiento": "Ready for launch",
+      "en-lanzamiento": "Launching",
       "en-produccion": "In production",
       "finalizado": "Completed",
       "investigacion": "Research"
@@ -97,6 +99,17 @@
     "screenshotPending": "Screenshot pending",
     "researchTitle": "Research",
     "researchApproach": "Focus areas"
+  },
+  "Technologies": {
+    "eyebrow": "04 — Technologies",
+    "title": "The tools I build with.",
+    "description": "The stack I have used in real projects, grouped by area. I pick the technology each project needs.",
+    "note": "No made-up percentages or skill levels: these are the tools I use in my work."
+  },
+  "Process": {
+    "eyebrow": "05 — How I work",
+    "title": "A clear process, from idea to support.",
+    "description": "Every project goes through the same stages, so you always know what is being done and what comes next."
   },
   "ProjectDetail": {
     "back": "All projects",

@@ -88,6 +88,8 @@
     },
     "status": {
       "en-desarrollo": "En desarrollo",
+      "listo-lanzamiento": "Listo para lanzamiento",
+      "en-lanzamiento": "En proceso de lanzamiento",
       "en-produccion": "En producción",
       "finalizado": "Finalizado",
       "investigacion": "Investigación"
@@ -97,6 +99,17 @@
     "screenshotPending": "Captura pendiente",
     "researchTitle": "Investigación",
     "researchApproach": "Enfoques"
+  },
+  "Technologies": {
+    "eyebrow": "04 — Tecnologías",
+    "title": "Herramientas con las que construyo.",
+    "description": "El stack que he usado en proyectos reales, organizado por área. Elijo la tecnología según lo que necesita cada proyecto.",
+    "note": "Sin porcentajes ni niveles inventados: estas son las herramientas que uso en mis desarrollos."
+  },
+  "Process": {
+    "eyebrow": "05 — Cómo trabajo",
+    "title": "Un proceso claro, de la idea al soporte.",
+    "description": "Cada proyecto pasa por las mismas etapas para que sepas qué se está haciendo y qué sigue."
   },
   "ProjectDetail": {
     "back": "Todos los proyectos",

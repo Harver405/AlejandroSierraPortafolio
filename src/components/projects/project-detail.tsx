@@ -107,6 +107,7 @@ export async function ProjectDetail({ project, locale }: { project: Project; loc
                 pendingLabel={tp("screenshotPending")}
                 sizes="(min-width: 1152px) 1152px, 100vw"
                 aspect={project.cover.placeholder ? "h-40 sm:h-52" : "aspect-[21/9]"}
+                eager
               />
             </div>
           </Reveal>

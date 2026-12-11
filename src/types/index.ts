@@ -16,6 +16,8 @@ export type ProjectKind = "comercial" | "investigacion";
 
 export type ProjectStatus =
   | "en-desarrollo"
+  | "listo-lanzamiento"
+  | "en-lanzamiento"
   | "en-produccion"
   | "finalizado"
   | "investigacion"
@@ -97,8 +99,22 @@ export interface ServiceCategory {
   items: Localized<string[]>;
 }
 
+/** Herramienta del stack. `icon` = clave del registro de íconos en technologies.tsx. */
+export interface TechnologyItem {
+  name: string | Localized;
+  icon: string;
+}
+
 export interface TechnologyCategory {
   id: string;
   title: Localized;
-  items: string[];
+  description: Localized;
+  items: TechnologyItem[];
+}
+
+/** Etapa del proceso de trabajo. */
+export interface ProcessStep {
+  number: string;
+  title: Localized;
+  description: Localized;
 }

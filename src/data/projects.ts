@@ -22,6 +22,17 @@ function placeholderImage(folder: string, name: Localized): ProjectImage {
   };
 }
 
+function screenshot(folder: string, name: Localized): ProjectImage {
+  return {
+    src: `/images/projects/${folder}/cover.webp`,
+    alt: {
+      es: `Captura de pantalla de ${name.es}`,
+      en: `Screenshot of ${name.en}`,
+    },
+    placeholder: false,
+  };
+}
+
 const aseduisName = { es: "ASEDUIS Carnet Digital", en: "ASEDUIS Digital ID Card" };
 const pasaportesName = {
   es: "Sistema de Citas para Pasaportes",
@@ -31,9 +42,9 @@ const vocacionalName = {
   es: "Perfil Vocacional Catatumbo — UIS",
   en: "Catatumbo Vocational Profile — UIS",
 };
-const encuestasName = {
-  es: "Plataforma de Encuestas ASEDUIS",
-  en: "ASEDUIS Survey Platform",
+const festivalName = {
+  es: "Festival del Egresado UIS",
+  en: "UIS Alumni Festival",
 };
 const ingeviajesName = { es: "Ingeviajes", en: "Ingeviajes" };
 const boleteriaName = {
@@ -89,10 +100,10 @@ export const projects: Project[] = [
       ],
     },
     stack: ["React Native", "Expo", "Next.js", "Supabase"],
-    status: "en-desarrollo",
+    status: "listo-lanzamiento",
     demoUrl: null,
     repoUrl: null,
-    cover: placeholderImage("aseduis", aseduisName),
+    cover: screenshot("aseduis", aseduisName),
     gallery: [],
   },
   {
@@ -136,12 +147,11 @@ export const projects: Project[] = [
       ],
     },
     stack: ["Next.js", "TypeScript", "Supabase", "Vercel"],
-    status: "por-confirmar",
+    status: "finalizado",
     demoUrl: null,
     repoUrl: null,
-    cover: placeholderImage("pasaportes", pasaportesName),
+    cover: screenshot("pasaportes", pasaportesName),
     gallery: [],
-    pending: ["Confirmar estado del proyecto."],
   },
   {
     number: "03",
@@ -182,55 +192,58 @@ export const projects: Project[] = [
       ],
     },
     stack: ["React", "Vite", "Tailwind CSS", "Supabase", "SheetJS"],
-    status: "por-confirmar",
+    status: "finalizado",
     demoUrl: null,
     repoUrl: null,
-    cover: placeholderImage("perfil-vocacional", vocacionalName),
+    cover: screenshot("perfil-vocacional", vocacionalName),
     gallery: [],
-    pending: ["Confirmar estado y nivel de complejidad."],
   },
   {
     number: "05",
-    slug: "plataforma-encuestas-aseduis",
+    slug: "festival-egresado-uis",
     kind: "comercial",
     complexity: "complejo",
-    name: encuestasName,
-    category: { es: "Sistema de encuestas", en: "Survey system" },
+    name: festivalName,
+    category: {
+      es: "Plataforma de inscripciones y gestión de evento",
+      en: "Event registration and management platform",
+    },
+    context: { es: "ASEDUIS + UIS", en: "ASEDUIS + UIS" },
     description: {
-      es: "Plataforma para crear, administrar y publicar múltiples encuestas mediante una solución centralizada.",
-      en: "Platform to create, manage and publish multiple surveys from a single centralized solution.",
+      es: "Plataforma de inscripción y administración del Festival del Egresado UIS: registro de asistentes y acompañantes, pagos en línea, convocatorias del festival y control de entregas e ingreso.",
+      en: "Registration and management platform for the UIS Alumni Festival: attendee and guest registration, online payments, festival open calls, and delivery and check-in control.",
     },
     problem: null,
     solution: null,
+    // Funcionalidades tomadas de los módulos del código (C:\Proyectos\festival-egresado).
     features: {
       es: [
-        "Gestión de varias encuestas",
-        "Constructor de 15 tipos de preguntas",
-        "Formularios dinámicos",
-        "Widget embebible en WordPress",
-        "Administración de respuestas",
-        "Seguridad mediante RLS",
-        "Estadísticas",
-        "Exportación CSV",
+        "Inscripción por pasos: datos personales, participación, acompañantes, resumen y pago",
+        "Pago en línea con Bold y confirmación por webhook",
+        "Inscripción a deportes y actividades",
+        "Guía de tallas y reporte de camisetas",
+        "Convocatorias de emprendimientos, talento cultural y competencia de barismo",
+        "Control de entregas e ingreso por QR o cédula",
+        "Panel administrativo: inscritos, pagos, actividades y configuración",
+        "Reportes y exportación a Excel",
       ],
       en: [
-        "Multiple survey management",
-        "Builder with 15 question types",
-        "Dynamic forms",
-        "Embeddable WordPress widget",
-        "Response management",
-        "Row Level Security (RLS)",
-        "Statistics",
-        "CSV export",
+        "Step-by-step registration: personal details, participation, guests, summary and payment",
+        "Online payment with Bold and webhook confirmation",
+        "Sign-up for sports and activities",
+        "T-shirt size guide and report",
+        "Open calls for entrepreneurs, cultural talent and a barista competition",
+        "Delivery and check-in control by QR or national ID",
+        "Admin panel: registrants, payments, activities and settings",
+        "Reports and Excel export",
       ],
     },
-    stack: ["Next.js", "TypeScript", "Supabase", "WordPress"],
-    status: "por-confirmar",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Zod", "Bold", "ExcelJS"],
+    status: "finalizado",
     demoUrl: null,
     repoUrl: null,
-    cover: placeholderImage("encuestas", encuestasName),
+    cover: screenshot("festival-egresado", festivalName),
     gallery: [],
-    pending: ["Confirmar estado del proyecto."],
   },
   {
     number: "06",
@@ -305,14 +318,13 @@ export const projects: Project[] = [
       ],
     },
     stack: ["HTML", "CSS", "JavaScript", "Supabase", "Vercel", "Bold", "pdf-lib", "QRCode"],
-    status: "por-confirmar",
-    demoUrl: null,
+    status: "en-produccion",
+    demoUrl: "https://aseduis-tickets-eight.vercel.app/",
     repoUrl: null,
-    cover: placeholderImage("boleteria", boleteriaName),
+    cover: screenshot("boleteria", boleteriaName),
     gallery: [],
     pending: [
-      "Validar lista de funcionalidades.",
-      "Confirmar estado (desarrollo / producción).",
+      "Validar lista de funcionalidades y arquitectura.",
       "Confirmar si el envío por WhatsApp es automático o asistido.",
     ],
   },
@@ -353,12 +365,11 @@ export const projects: Project[] = [
       ],
     },
     stack: ["HTML", "CSS", "JavaScript"],
-    status: "por-confirmar",
-    demoUrl: null,
+    status: "en-lanzamiento",
+    demoUrl: "https://ingeviajes-snowy.vercel.app/",
     repoUrl: null,
-    cover: placeholderImage("ingeviajes", ingeviajesName),
+    cover: screenshot("ingeviajes", ingeviajesName),
     gallery: [],
-    pending: ["Confirmar estado del proyecto."],
   },
   {
     number: "08",
